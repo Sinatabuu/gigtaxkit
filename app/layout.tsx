@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import "./globals.css";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "GigTaxKit — Tax Tools for Gig Workers & Side Hustlers",
@@ -10,28 +11,54 @@ export const metadata: Metadata = {
   other: {
     "fo-verify": "5c3cc308-83eb-4114-933b-74822d678e20",
   },
+  openGraph: {
+    title: "GigTaxKit — Tax Tools for Gig Workers",
+    description: "Plain-English tax software comparisons for Uber, DoorDash, and freelancers.",
+    url: "https://gigataxkitt.com",
+    siteName: "GigTaxKit",
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "GigTaxKit — Tax Tools for Gig Workers",
+    description: "Plain-English tax software comparisons for Uber, DoorDash, and freelancers.",
+  },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <body className="min-h-screen bg-white text-gray-900 antialiased">
-        <header className="border-b border-gray-200">
+        <header className="border-b border-gray-200 bg-white">
           <div className="mx-auto flex max-w-4xl items-center justify-between px-4 py-4">
-            <Link href="/" className="text-xl font-extrabold text-[#2B27AB]">
+            
+            {/* LOGO SECTION */}
+            <Link href="/" className="flex items-center gap-2">
+            <Image 
+              src="/logo.png" 
+              alt="GigTaxKit Logo" 
+              width={40} 
+              height={40}
+              priority
+            />
+            <span className="text-xl font-extrabold text-[#2B27AB] hidden sm:block">
               Gig<span className="text-[#52C4CF]">Tax</span>Kit
-            </Link>
-            <nav className="text-sm space-x-4">
-            <Link href="/about" className="text-gray-600 hover:underline">
-              About
-            </Link>
-            <Link href="/disclosure" className="text-gray-600 hover:underline">
-              Disclosure
-            </Link>
-            <Link href="/privacy" className="text-gray-600 hover:underline">
-              Privacy
-            </Link>
-          </nav>
+            </span>
+          </Link>
+
+            {/* NAVIGATION */}
+            <nav className="flex text-sm gap-4 sm:gap-6">
+              <Link href="/about" className="text-gray-600 hover:text-[#2B27AB] transition-colors">
+                About
+              </Link>
+              <Link href="/tools/mileage-calculator" className="text-gray-600 hover:text-[#2B27AB] transition-colors">
+                Tools
+              </Link>
+              <Link href="/disclosure" className="text-gray-600 hover:text-[#2B27AB] transition-colors">
+                Disclosure
+              </Link>
+            </nav>
           </div>
         </header>
         <main>{children}</main>

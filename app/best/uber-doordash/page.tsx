@@ -3,6 +3,30 @@ import { products } from "@/data/products";
 import AffiliateButton from "@/components/AffiliateButton";
 import ComparisonTable from "@/components/ComparisonTable";
 
+// Add this helper function before the main component
+function generateStructuredData() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: "Best Tax Software for Uber & DoorDash Drivers (2027)",
+    description: "A teacher's plain-English guide to filing 2026 gig-work taxes.",
+    author: {
+      "@type": "Person",
+      name: "Sammy",
+      jobTitle: "Teacher & Mentor",
+    },
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    publisher: {
+      "@type": "Organization",
+      name: "GigTaxKit",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://gigataxkitt.com/logo.png", // Update when you have a logo
+      },
+    },
+  };
+}
 export const metadata: Metadata = {
   title: "Best Tax Software for Uber & DoorDash Drivers (2027) | GigTaxKit",
   description:
@@ -203,6 +227,12 @@ export default function UberDoorDashGuide() {
       <p className="mt-6 text-xs italic text-gray-500">
         Educational content, not tax advice. Consult a CPA for your situation.
       </p>
+      <script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify(generateStructuredData()),
+  }}
+/>
     </article>
   );
 }
