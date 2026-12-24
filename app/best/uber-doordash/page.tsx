@@ -186,7 +186,7 @@ export default function UberDoorDashGuide() {
           <AffiliateButton 
             href={byId("freetaxusa")?.affiliateUrl || "#"} 
             label="Start Filing for Free →" 
-            variant="light"
+            
           />
         </div>
       </div>
