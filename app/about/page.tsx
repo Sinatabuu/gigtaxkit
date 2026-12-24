@@ -84,10 +84,10 @@ export default function AboutPage() {
         <p className="mt-2">
           Email:{" "}
           <a
-            href="mailto:hello@gigataxkitt.com"
+            href="mailto:hello@mysidehustletax.com"
             className="text-[#2B27AB] underline"
           >
-            hello@gigataxkitt.com
+            hello@mysidehustletax.com
           </a>
         </p>
       </section>

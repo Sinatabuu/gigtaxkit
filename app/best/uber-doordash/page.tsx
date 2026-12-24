@@ -22,7 +22,7 @@ function generateStructuredData() {
       name: "GigTaxKit",
       logo: {
         "@type": "ImageObject",
-        url: "https://gigataxkitt.com/logo.png", // Update when you have a logo
+        url: "https://mysidehustletax.com/logo.png", // Update when you have a logo
       },
     },
   };

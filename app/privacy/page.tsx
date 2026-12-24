@@ -73,10 +73,10 @@ export default function PrivacyPage() {
           data, including the right to access, correct, or delete information.
           Contact us at{" "}
           <a
-            href="mailto:hello@gigataxkitt.com"
+            href="mysidehustletax.com"
             className="text-[#2B27AB] underline"
           >
-            hello@gigataxkitt.com
+            hello@mysidehustletax.com
           </a>{" "}
           with any requests.
         </p>

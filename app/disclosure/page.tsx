@@ -77,10 +77,10 @@ export default function DisclosurePage() {
           If you have any questions about our affiliate disclosures or how we
           operate, please contact us at{" "}
           <a
-            href="mailto:hello@gigataxkitt.com"
+            href="mysidehustletax.com"
             className="text-[#2B27AB] underline"
           >
-            hello@gigataxkitt.com
+            hello@
           </a>
           .
         </p>

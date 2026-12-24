@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "GigTaxKit — Tax Tools for Gig Workers",
     description: "Plain-English tax software comparisons for Uber, DoorDash, and freelancers.",
-    url: "https://gigataxkitt.com",
+    url: "https://mysidehustletax.com",
     siteName: "GigTaxKit",
     locale: "en_US",
     type: "website",
