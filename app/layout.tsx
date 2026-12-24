@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     "Plain-English comparisons of US tax software for Uber drivers, freelancers and side hustlers.",
   other: {
     "fo-verify": "5c3cc308-83eb-4114-933b-74822d678e20",
+    "google-site-verification": "E64SuHZnBC058EmaR-OvhOmnLUraaWc_A1p4qVDHgWs", // ✅ Added
   },
   openGraph: {
     title: "GigTaxKit — Tax Tools for Gig Workers",
@@ -25,7 +26,6 @@ export const metadata: Metadata = {
     description: "Plain-English tax software comparisons for Uber, DoorDash, and freelancers.",
   },
 };
-
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
