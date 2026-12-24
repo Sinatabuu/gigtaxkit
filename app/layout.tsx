@@ -38,8 +38,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <Image 
               src="/logo.png" 
               alt="GigTaxKit Logo" 
-              width={40} 
-              height={40}
+              width={80} 
+              height={80}
               priority
             />
             <span className="text-xl font-extrabold text-[#2B27AB] hidden sm:block">
