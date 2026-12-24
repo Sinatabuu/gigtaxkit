@@ -21,11 +21,17 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <Link href="/" className="text-xl font-extrabold text-[#2B27AB]">
               Gig<span className="text-[#52C4CF]">Tax</span>Kit
             </Link>
-            <nav className="text-sm">
-              <Link href="/disclosure" className="text-gray-600 hover:underline">
-                Disclosure
-              </Link>
-            </nav>
+            <nav className="text-sm space-x-4">
+            <Link href="/about" className="text-gray-600 hover:underline">
+              About
+            </Link>
+            <Link href="/disclosure" className="text-gray-600 hover:underline">
+              Disclosure
+            </Link>
+            <Link href="/privacy" className="text-gray-600 hover:underline">
+              Privacy
+            </Link>
+          </nav>
           </div>
         </header>
         <main>{children}</main>
